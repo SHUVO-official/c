@@ -31,6 +31,6 @@ int main()
         printf("Combination: %d\n",nCr);
         int nPr=permutation(n,r);
         printf("Permutation: %d",nPr);
-
         return 0;
+        
     }
